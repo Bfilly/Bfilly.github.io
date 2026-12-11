@@ -179,3 +179,13 @@ dialog button{position:fixed;top:14px;right:14px;width:44px;height:44px;border-r
  .pgrid,.sgrid{grid-template-columns:minmax(0,1fr)}.nav .brand{display:none}.nav .wrap{gap:0 20px;font-size:14px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.nav .wrap::-webkit-scrollbar{display:none}.fbpages{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:480px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.posts,.wall{grid-template-columns:minmax(0,1fr)}.fbpages span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fan img,.shot img{transition:none}}
+
+.kpis.fund div{background:var(--panel);padding:20px}
+.kpis.fund b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(28px,3vw,40px);line-height:1.05;color:var(--navy)}
+.kpis.fund span{display:block;margin-top:8px;color:var(--soft);font-size:14px}
+.ftable{width:100%;max-width:720px;border-collapse:collapse;margin-top:28px;font-size:15px}
+.ftable caption{text-align:left;font-family:Oswald,sans-serif;font-size:18px;color:var(--navy);margin-bottom:8px}
+.ftable th,.ftable td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+.ftable th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.ftable td:last-child,.ftable th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:760px){.kpis.fund{grid-template-columns:repeat(2,minmax(0,1fr))}}
